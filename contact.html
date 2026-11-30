@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系我们 | NexusTech 星联科技</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="img-box">
+      <img src="./img/dock.jpg" alt="loge">
+      <a href="index.html" class="logo">Nexus<span>Tech</span></a>
+      </div>
+      <button class="nav-toggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu">
+        <a href="index.html">首页</a>
+        <a href="products.html">产品介绍</a>
+        <a href="about.html">企业介绍</a>
+        <a href="cases.html">案例展示</a>
+        <a href="contact.html">联系我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>联系我们</h1>
+      <p>留下您的需求，我们会尽快与您沟通合适的解决方案</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-wrap">
+
+      <div>
+        <h2 style="font-size:1.5rem; margin-bottom:24px;">联系方式</h2>
+        <ul class="contact-info">
+          <li><span class="icon">📞</span>电话：13695542342</li>
+          <li><span class="icon">✉️</span>邮箱：hello@nexustech.example</li>
+          <li><span class="icon">📍</span>地址：上海健康医学院东苑12号楼325</li>
+          <li><span class="icon">🕘</span>工作时间：周一至周五 1:00–24:00</li>
+        </ul>
+        <p class="form-note">欢迎就产品咨询、定制开发、合作洽谈等事项与我们联系。</p>
+      </div>
+
+      <div>
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">姓名</label>
+            <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+          </div>
+          <div class="form-group">
+            <label for="email">邮箱</label>
+            <input type="email" id="email" name="email" placeholder="请输入您的邮箱" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">咨询主题</label>
+            <select id="subject" name="subject">
+              <option value="产品咨询">产品咨询</option>
+              <option value="定制开发">定制开发</option>
+              <option value="合作洽谈">合作洽谈</option>
+              <option value="其他">其他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">留言内容</label>
+            <textarea id="message" name="message" placeholder="请简要描述您的需求或问题" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">提交留言</button>
+          <p class="form-note">本表单为静态演示，提交后不会真实发送邮件；上线时可接入后端或表单服务。</p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>NexusTech 星联科技</h4>
+          <p>专注企业数字化转型，以可靠技术与长期服务陪伴客户成长。</p>
+        </div>
+        <div>
+          <h4>导航</h4>
+          <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="products.html">产品介绍</a></li>
+            <li><a href="about.html">企业介绍</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>更多</h4>
+          <ul>
+            <li><a href="cases.html">案例展示</a></li>
+            <li><a href="contact.html">联系我们</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>联系方式</h4>
+          <ul>
+            <li>hello@nexustech.example</li>
+            <li>400-000-0000</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 NexusTech 星联科技 版权所有</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
