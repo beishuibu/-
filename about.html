@@ -128,5 +128,17 @@
   </footer>
 
   <script src="js/main.js"></script>
+
+  <audio id="bgm" loop>
+  <source src="./mp3/星茶会.mp3" type="audio/mpeg">
+
+
+<script>
+// 监听页面任意点击，然后播放（绕过浏览器限制）
+document.addEventListener('click', () => {
+  const audio = document.getElementById('bgm');
+  audio.play();
+}, {once:true}) // once:true 只触发一次
+</script>
 </body>
 </html>
